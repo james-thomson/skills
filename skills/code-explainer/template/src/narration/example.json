@@ -1,0 +1,32 @@
+{
+  "_comment": "One entry per caption, used in the scene as caption().say(line('intro')). Use a plain string, or {caption, say} when the spoken version should differ from the on-screen one. Run `npm run voice` after editing.",
+  "intro": "Why does saving the same message twice create two rows?",
+  "follow": {
+    "caption": "Follow one save: message 42, \"Login\"",
+    "say": "Let's follow one save: message forty-two, called Login."
+  },
+  "insert": {
+    "caption": "The service always calls insert()",
+    "say": "The service always calls insert, which adds a new row."
+  },
+  "again": {
+    "caption": "Save the same message again…",
+    "say": "Now save the same message again."
+  },
+  "duplicate": {
+    "caption": "Same id, but insert() adds a second row",
+    "say": "Same id, but insert adds a second row."
+  },
+  "fix": {
+    "caption": "The fix: upsert by id instead of insert",
+    "say": "The fix is to upsert by id, instead of inserting."
+  },
+  "replay": {
+    "caption": "Same two saves, after the fix",
+    "say": "Here are the same two saves, after the fix."
+  },
+  "result": {
+    "caption": "Still one row: id 42 is updated, not duplicated",
+    "say": "Still one row. Message forty-two is updated, not duplicated."
+  }
+}

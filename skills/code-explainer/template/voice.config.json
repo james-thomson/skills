@@ -1,0 +1,20 @@
+{
+  "engine": "piper",
+
+  "piper": {
+    "voice": "en_GB-alan-medium",
+    "voicesDir": "~/.local/share/piper-voices",
+    "lengthScale": 1.0,
+    "sentenceSilence": 0.25
+  },
+
+  "edge-tts": {
+    "voice": "en-GB-RyanNeural",
+    "rate": "+0%",
+    "pitch": "+0Hz"
+  },
+
+  "placeholder": {
+    "wordsPerSecond": 2.6
+  }
+}
